@@ -1,0 +1,20 @@
+# Dependency directory
+node_modules/
+
+# Build outputs
+/dist/
+/build/
+
+# Environment variables (Sensitive data)
+.env
+*.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
